@@ -1956,8 +1956,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 1040,
-        "y": 920,
+        "x": 1060,
+        "y": 840,
         "wires": []
     },
     {
